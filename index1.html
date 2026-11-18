@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Don't mind me</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <h1>Handsome Library</h1>
+      <p>Library for Handsome men</p>
+    </header>
+
+    <nav>
+      <a href="#books">Books</a>
+      <a href="#notes">My Notes</a>
+    </nav>
+
+    <main>
+      <section id="books">
+        <h2>My Books</h2>
+
+        <div class="book-grid">
+
+        <article class="book-card">
+          <h3>Self-Help</h3>
+          <p><strong>Category: </strong>Non-Fiction</p>
+          <p><strong>Description: </strong>A BETTER YOU STARTS WITH ONE BOOK!.</p>
+        </article>
+
+        <article class="book-card">
+          <h3>Investigative-Journalist</h3>
+          <p><strong>Category: </strong>Non-Fiction</p>
+          <p><strong>Description: </strong>Uncover the Truth. Discover the Story.</p>
+        </article>
+
+        <article class="book-card">
+          <h3>Thriller</h3>
+          <p><strong>Category: </strong>Fiction</p>
+          <p><strong>Description: </strong>BOO!</p>
+        </article>
+        </div>
+      </section>
+
+      <section id="notes">
+        <h2>Add notes</h2>
+        <form>
+
+            <div>
+                <label for="book-title">Book Title</label>
+                <textarea
+                id="book-title" name="bookTitle" type="text" required>
+                </textarea>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="book-note">Your Note</label>
+                <textarea
+                  id="book-note"
+                  name="note"
+                  rows="4"
+                  required>
+                </textarea>
+            </div>
+
+            <br>
+
+            
+
+            <div>
+                <label for="quantity">Quantity</label>
+                <input id="quantity" name="quantity" type="number" min="1" value="1" required>
+            </div>
+
+            <br>
+
+            <button type="submit">Save Note</button>
+        </form>
+        
+        <p id="form-error" role="alert"></p>
+        <ul id="note-list"></ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
